@@ -1,0 +1,63 @@
+/* REGLA 1: selector universal, aplica la fuente Roboto de Google Fonts a todo el documento */
+* {
+    font-family: 'Roboto', sans-serif;
+}
+/* REGLA 2: el body tiene margen 0 y padding del 20% solo a izquierda y derecha */
+body {
+    margin: 0;
+    padding-left: 20%;
+    padding-right: 20%;
+}
+/* REGLA 3: los elementos h1 tienen el texto centrado y color darkcyan */
+h1 {
+    text-decoration: underline;
+    text-align: center;
+    color: darkcyan;
+}
+/* REGLA 4: los elementos con la clase .selector tienen color lightcyan */
+.selector {
+    color: lightcyan;
+}
+/* REGLA 5: los elementos con la clase .selector tienen borde de 1px sólido lightcyan y borde redondeado de 5px */
+.selectors {
+    color: 5%;
+    border: 1px solid darkcyan;
+    border-radius: 5px;
+}
+/* REGLA 6: el elemento con id #universal tiene color lightgoldenrodyellow */
+#universal {
+    color: lightgoldenrodyellow;
+}
+/* REGLA 7: los elementos h2 con la clase .selector y el id #universal tienen color darkcyan, padding de 1px y borde redondeado de 5px */
+h2.selector,
+h2#universal {
+    background-color: darkcyan;
+    padding: 1%;
+    border-radius: 5px;
+}
+/* REGLA 8: Los elementos de span tienen fuente en negrita, fondo negro y texto blanco */
+span {
+    font-weight: 900;
+    background-color: black;
+    color: white;
+}
+/* REGLA 9: Los elementos de enlace dentro de elementos de lista no tienen decoración de texto */
+li > a {
+    text-decoration: none;
+}
+/* REGLA 10: Los elementos h3 tienen fondo verde oscuro con transparencia, padding de 0.5px y borde redondeado de 5px */
+h3 {
+    background-color: rgba(0, 139, 139, 0.5);
+    padding: 0.5px;
+    border-radius: 5px;
+}
+/* REGLA 11: Los elementos dentro del contenedor #gallery tienen ancho del 100% */
+#gallery div {
+    width: 100%;
+}
+
+
+
+
+    
+
