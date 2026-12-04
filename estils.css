@@ -20,7 +20,7 @@ h1 {
 }
 /* REGLA 5: los elementos con la clase .selector tienen borde de 1px sólido lightcyan y borde redondeado de 5px */
 .selectors {
-    color: 5%;
+    padding: 5%;
     border: 1px solid darkcyan;
     border-radius: 5px;
 }
